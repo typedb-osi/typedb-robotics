@@ -23,5 +23,4 @@ Have fun!
 
 ## Example Queries
 
-TODO!
-
+Coming soon!
